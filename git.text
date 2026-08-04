@@ -1,0 +1,33 @@
+1. What is Version Control and why is it important?
+
+Version control is a system that records changes made to files over time. It helps developers keep track of every change, restore previous versions, and collaborate with others without losing work.
+
+Importance:
+
+Tracks all changes made to files.
+Restores previous versions when needed.
+Prevents accidental data loss.
+Makes team collaboration easier.
+Maintains a complete project history.
+2. Why do developers use Git?
+
+Git is a distributed version control system that helps developers manage source code efficiently. It allows developers to work independently, create branches, merge code, and collaborate with team members.
+
+Reasons developers use Git:
+
+Tracks code changes.
+Supports teamwork.
+Creates branches for new features.
+Merges code safely.
+Maintains project history.
+Works both online and offline.
+3. Common problems Git solves
+
+Git helps solve many challenges during software development.
+
+Prevents overwriting teammates' code.
+Keeps a history of all code changes.
+Allows recovery of deleted or modified files.
+Makes collaboration easier.
+Supports multiple developers working simultaneously.
+Helps resolve merge conflicts.
