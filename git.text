@@ -1,0 +1,61 @@
+: Hello World Python Program
+Objective
+
+Set up the Python development environment and create your first Python program to understand the basic syntax and execution of Python.
+
+Step 1: Install Python
+Download Python from: https://www.python.org/downloads/
+Install Python on your computer.
+During installation, select "Add Python to PATH".
+
+Verification:
+Open Command Prompt or Terminal and run:
+
+python --version
+
+Output Example:
+
+Python 3.13.0
+Step 2: Set Up an IDE
+
+You can use any Python IDE such as:
+
+Visual Studio Code (VS Code)
+PyCharm
+IDLE (comes with Python)
+
+Open the IDE and create a new file named:
+
+hello.py
+Step 3: Write the Python Program
+# Hello World Program
+
+print("Hello, World!")
+print("Welcome to Python Programming!")
+print("My first Python program is running successfully.")
+Step 4: Run the Program
+
+Run the program from your IDE or terminal:
+
+python hello.py
+Output
+Hello, World!
+Welcome to Python Programming!
+My first Python program is running successfully.
+Evaluation Criteria
+1. Python is correctly installed and configured ✅
+Verified using:
+python --version
+2. IDE setup is completed successfully ✅
+Installed VS Code/PyCharm/IDLE.
+Created a file named hello.py.
+3. Program runs without errors ✅
+
+Output:
+
+Hello, World!
+Welcome to Python Programming!
+My first Python program is running successfully.
+Conclusion
+
+The Python development environment was successfully configured, the IDE was set up correctly, and the first Python program executed successfully without any errors.
